@@ -92,4 +92,12 @@ Continuously updated as I solve more problems.
 |  |
 | ------- |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rongalidhanush/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+## String
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rongalidhanush/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rongalidhanush/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
